@@ -1,9 +1,10 @@
 package main
 
 import (
-	"go1fl-sprint6-final-tpl/internal/server"
 	"log"
 	"os"
+
+	"github.com/Evgeny-Vorobiev/go1fl-sprint6-final-tpl/internal/server"
 )
 
 func main() {

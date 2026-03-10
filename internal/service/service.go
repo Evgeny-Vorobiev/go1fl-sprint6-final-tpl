@@ -2,8 +2,9 @@ package service
 
 import (
 	"fmt"
-	"go1fl-sprint6-final-tpl/pkg/morse"
 	"strings"
+
+	"github.com/Evgeny-Vorobiev/go1fl-sprint6-final-tpl/pkg/morse"
 )
 
 // IsMorse проверяет, содержит ли строка только символы кода Морзе

@@ -1,7 +1,6 @@
 package handlers
 
 import (
-	"go1fl-sprint6-final-tpl/internal/service"
 	"io"
 	"log"
 	"net/http"
@@ -9,6 +8,8 @@ import (
 	"path/filepath"
 	"strings"
 	"time"
+
+	"github.com/Evgeny-Vorobiev/go1fl-sprint6-final-tpl/internal/service"
 )
 
 // ServeHTML возвращает HTML-форму из файла index.html

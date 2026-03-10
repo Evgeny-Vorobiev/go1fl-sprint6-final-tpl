@@ -1,10 +1,11 @@
 package server
 
 import (
-	"go1fl-sprint6-final-tpl/internal/handlers"
 	"log"
 	"net/http"
 	"time"
+
+	"github.com/Evgeny-Vorobiev/go1fl-sprint6-final-tpl/internal/handlers"
 )
 
 // Server структура сервера с логгером и HTTP-сервером

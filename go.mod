@@ -1,3 +1,3 @@
-module go1fl-sprint6-final-tpl
+module github.com/Evgeny-Vorobiev/go1fl-sprint6-final-tpl
 
-go 1.25.6
+go 1.24.0
